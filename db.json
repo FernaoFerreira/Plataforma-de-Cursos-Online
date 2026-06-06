@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "nomeCompleto": "Ana Silva",
+      "email": "ana@email.com"
+    },
+    {
+      "id": "u2",
+      "nomeCompleto": "Bruno Costa",
+      "email": "bruno@email.com"
+    },
+    {
+      "nomeCompleto": "Davi Dias",
+      "email": "tui@gmail.co",
+      "senha": "123456",
+      "id": "-Mj4SZF"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "nome": "Programação",
+      "descricao": "Cursos de desenvolvimento"
+    },
+    {
+      "id": "c2",
+      "nome": "Design",
+      "descricao": "Design gráfico e UX"
+    }
+  ],
+  "courses": [
+    {
+      "id": "cr1",
+      "titulo": "JavaScript para Iniciantes",
+      "descricao": "Fundamentos de JS",
+      "idInstrutor": "u1",
+      "idCategoria": "c1",
+      "nivel": "Iniciante",
+      "totalAulas": 0,
+      "totalHoras": 0
+    },
+    {
+      "id": "cr2",
+      "titulo": "Design de Interfaces",
+      "descricao": "UI/UX básico",
+      "idInstrutor": "u2",
+      "idCategoria": "c2",
+      "nivel": "Intermediário",
+      "totalAulas": 0,
+      "totalHoras": 0
+    }
+  ],
+  "modules": [],
+  "lessons": [],
+  "enrollments": [],
+  "plans": [
+    {
+      "id": "p1",
+      "nome": "Mensal",
+      "descricao": "Acesso 1 mês",
+      "preco": 39.9,
+      "duracaoMeses": 1
+    }
+  ],
+  "subscriptions": [],
+  "payments": [],
+  "certificates": []
+}
